@@ -1,0 +1,4 @@
+targets:
+  $default:
+    builders:
+      moor_generator:moor

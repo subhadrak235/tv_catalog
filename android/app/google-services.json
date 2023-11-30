@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "697518063544",
+    "project_id": "tvcatalog-e59dd",
+    "storage_bucket": "tvcatalog-e59dd.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:697518063544:android:6c9942f8238503ea1f594d",
+        "android_client_info": {
+          "package_name": "com.example.tv_catalog"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCWx6V0oBshNE56puix0av0XtELS8qiqVc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

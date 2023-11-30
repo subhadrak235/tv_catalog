@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>API_KEY</key>
+	<string>AIzaSyBlZYSB7ASkIpnR2LQT5OqezcI6tDkLipY</string>
+	<key>GCM_SENDER_ID</key>
+	<string>697518063544</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.example.tvCatalog.RunnerTests</string>
+	<key>PROJECT_ID</key>
+	<string>tvcatalog-e59dd</string>
+	<key>STORAGE_BUCKET</key>
+	<string>tvcatalog-e59dd.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:697518063544:ios:8578dfbe617f51fd1f594d</string>
+</dict>
+</plist>
